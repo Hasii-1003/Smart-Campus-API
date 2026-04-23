@@ -137,7 +137,7 @@ JSON body: { "error": "...", "code": "LINKED_RESOURCE_NOT_FOUND" }
 - 500 Internal Server Error: unexpected errors are caught by the global mapper
 JSON body: { "error": "INTERNAL_ERROR", "message": "Something went wrong on the server. Please try again later." }
 
-## Design Decisions & Coursework Questions
+## Coursework Questions
 
 ### Part 1.1: Default lifecycle of a JAX-RS Resource class
 In Jersey, resource classes are typically request-scoped by default, meaning a new instance per request.
