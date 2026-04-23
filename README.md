@@ -27,6 +27,14 @@ This project is a RESTful API for managing Rooms, Sensors, and Sensor Readings i
 - JDK 11 or higher
 
 ---
+### Steps
+- Open NetBeans
+- Click File → Open Project
+- Select the Smart_Campus_API (Maven project)
+- Ensure Tomcat Server is configured under Services
+- Right-click the project → Run
+
+NetBeans will build and deploy the project automatically.
 
 ## Base URL
 http://localhost:8080/smart-campus-api/api/v1
@@ -56,3 +64,18 @@ http://localhost:8080/smart-campus-api/api/v1
 - Get readings - GET /api/v1/sensors/{sensorId}/readings
 
 ---
+
+## Sample CURL Commands
+
+1. Discovery
+
+BASE="http://localhost:8080/smart-campus-api/api/v1"
+
+2. Create a room
+
+curl -X POST "http://localhost:8080/smart-campus-api/api/v1/rooms" \
+  -H "Content-Type: application/json" \
+  -d '{
+        "name": "Lab 1",
+        "capacity": 40
+      }'
