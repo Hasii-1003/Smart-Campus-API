@@ -37,3 +37,22 @@ http://localhost:8080/smart-campus-api/api/v1
 
 ### Discovery
 - GET /api/v1
+
+### Rooms
+- Create a room - POST /api/v1/rooms
+- Get a specific room - GET /api/v1/rooms/{roomId}
+- Delete a room - DELETE /api/v1/rooms/{roomId}
+- Get all rooms - GET /api/v1/rooms
+
+---
+### Sensors
+- Create a sensor - POST /api/v1/sensors
+- Get all sensors - GET /api/v1/sensors
+- Filter sensors by type - GET /api/v1/sensors?type=CO2
+
+---
+### Sensor Readings
+- Add reading - POST /api/v1/sensors/{sensorId}/readings
+- Get readings - GET /api/v1/sensors/{sensorId}/readings
+
+---
