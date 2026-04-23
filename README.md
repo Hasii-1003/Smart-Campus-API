@@ -69,13 +69,17 @@ http://localhost:8080/smart-campus-api/api/v1
 
 1. Discovery
 
-BASE="http://localhost:8080/smart-campus-api/api/v1"
+## Base URL
+```bash
+BASE="http://localhost:8080/Smart_Campus_API/api/v1" 
 
 2. Create a room
 
-curl -X POST "http://localhost:8080/smart-campus-api/api/v1/rooms" \
+curl -i -X POST "$BASE/rooms" \
   -H "Content-Type: application/json" \
   -d '{
-        "name": "Lab 1",
-        "capacity": 40
-      }'
+    "id": "LIB-301",
+    "name": "Library Quiet Study",
+    "capacity": 40,
+    "sensorIds": []
+  }'
