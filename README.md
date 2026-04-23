@@ -1,28 +1,39 @@
-#”Smart Campus” Sensor &amp; Room Management API (JAX-RS)
-##Client-Server Architectures - Coursework (2025/26)
+# "Smart Campus" Sensor & Room Management API (JAX-RS)
 
-###Duwalage Hasini Randka Siriwardena | w2121379 | 20241565
+## Client-Server Architectures - Coursework (2025/26)
 
-##Overview
+### Duwalage Hasini Randika Siriwardena | w2121379 | 20241565
+
+---
+
+## Overview
 This project is a RESTful API for managing Rooms, Sensors, and Sensor Readings in a Smart Campus environment. It is built using JAX-RS (Jersey) and deployed on Apache Tomcat. All data is stored in-memory using thread-safe Java collections (no database required).
 
-##Tech Stack
-Java 11+
-JAX-RS (Jersey)
-Apache Tomcat 9 
-Maven (WAR packaging)
+---
 
-##Running the Project (NetBeans + Tomcat)
-###Prerequisites
-NetBeans IDE
-Apache Tomcat 9 configured in NetBeans
-JDK 11 or higher
+## Tech Stack
+- Java 11+
+- JAX-RS (Jersey)
+- Apache Tomcat 9
+- Maven (WAR packaging)
 
-##Base URL
-After deployment, access the API at:
+---
+
+## Running the Project (NetBeans + Tomcat)
+
+### Prerequisites
+- NetBeans IDE
+- Apache Tomcat 9 configured in NetBeans
+- JDK 11 or higher
+
+---
+
+## Base URL
 http://localhost:8080/smart-campus-api/api/v1
 
-##API Endpoints
-###Discovery - GET /api/v1
+---
 
+## API Endpoints
 
+### Discovery
+- GET /api/v1
